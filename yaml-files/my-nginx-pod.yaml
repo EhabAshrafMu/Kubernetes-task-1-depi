@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    app: wen
+  name: my-nginx
+spec:
+  containers:
+    - image: nginx
+      name: my-nginx
+      ports:
+        - containerPort: 80
+          protocol: TCP
